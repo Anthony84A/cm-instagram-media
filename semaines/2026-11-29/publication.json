@@ -1,0 +1,49 @@
+{
+ "post1": {
+  "date": "2026-12-01T10:00:00",
+  "type": "POST",
+  "media": [
+   "2026-12-01-post1-01.jpg",
+   "2026-12-01-post1-02.jpg",
+   "2026-12-01-post1-03.jpg",
+   "2026-12-01-post1-04.jpg",
+   "2026-12-01-post1-05.jpg",
+   "2026-12-01-post1-06.jpg",
+   "2026-12-01-post1-07.jpg"
+  ],
+  "caption": "Mentions légales, RGPD, cookies : votre site internet est-il en règle ? Voici la checklist à garder sous la main.\n\nMême un petit site vitrine d'artisan ou de commerçant doit respecter quelques obligations :\n✓ des mentions légales complètes (identité, SIRET, contact, hébergeur) ;\n✓ une politique de confidentialité dès qu'un formulaire collecte des données ;\n✓ un bandeau cookies où « Refuser » est aussi simple que « Accepter » ;\n✓ des CGV si vous vendez en ligne ;\n✓ un formulaire qui ne demande que l'essentiel.\n\nCette checklist donne les grandes lignes : selon votre activité, d'autres obligations peuvent s'appliquer.\n\nEnregistrez ce post pour vérifier votre site à tête reposée.\n\n#mentionslegales #rgpd #sitevitrine #creationsiteinternet #vaucluse",
+  "alt": [
+   "Couverture sur fond bleu nuit, étiquette « checklist » : « Votre site est-il en règle ? ». Sous-titre : mentions légales, RGPD, cookies, les 5 points à vérifier, même pour un petit site vitrine.",
+   "Point 01 : des mentions légales complètes. Nom ou raison sociale, SIRET, adresse, e-mail ou téléphone et coordonnées de l'hébergeur, sur une page accessible depuis tout le site.",
+   "Point 02 : une politique de confidentialité. Dès qu'un formulaire de contact collecte un nom ou un e-mail, expliquer quelles données sont gardées, pourquoi et combien de temps.",
+   "Point 03 : un bandeau cookies honnête, obligatoire pour les cookies de pub ou de suivi. Selon la CNIL, « Refuser » doit être aussi simple que « Accepter ».",
+   "Point 04 : des CGV si vous vendez en ligne. Prix, livraison, droit de rétractation de 14 jours, médiateur de la consommation.",
+   "Point 05 : un formulaire qui va à l'essentiel. Le RGPD impose de collecter le minimum utile : nom, e-mail, message suffisent souvent.",
+   "Dernière slide : « Enregistrez cette checklist », avec un bouton bleu « Enregistrer ce post ». Anthony Arniaud, développeur web, Vaucluse et Luberon."
+  ]
+ },
+ "post2": {
+  "date": "2026-12-02T18:00:00",
+  "type": "REEL",
+  "media": [
+   "2026-12-02-post2-reel.mp4"
+  ],
+  "cover": "2026-12-02-post2-01.jpg",
+  "caption": "Votre entreprise est introuvable sur Google Maps ? Voici comment apparaître dans les recherches locales.\n\nQuand quelqu'un cherche « menuisier Luberon » ou « coiffeur Pertuis », Google affiche d'abord une carte avec les entreprises du coin. Pour y être :\n1. Créez votre fiche Google Business Profile (c'est gratuit).\n2. Remplissez-la entièrement : horaires, services, zone d'intervention, vraies photos de votre travail.\n3. Demandez des avis à vos clients satisfaits, et répondez à chacun.\n\nEt pour transformer ces visites en demandes de devis, reliez votre fiche à un site internet clair et rapide.\n\nEnregistrez cette vidéo pour vous y mettre cette semaine.\n\n#googlebusinessprofile #referencementlocal #artisan #luberon #vaucluse",
+  "alt": [
+   "Vidéo de 15 secondes au texte animé sur fond bleu nuit. Accroche : « Introuvable sur Google Maps ? Vos concurrents, eux, y sont. » Trois étapes défilent : créez votre fiche Google Business Profile, gratuite ; remplissez-la à 100 % avec horaires, services, zone et vraies photos ; demandez des avis à vos clients satisfaits. Fin : « Faites-le cette semaine », bouton « Enregistrer la vidéo »."
+  ]
+ },
+ "post3": {
+  "date": "2026-12-04T10:00:00",
+  "type": "REEL",
+  "media": [
+   "2026-12-04-post3-reel.mp4"
+  ],
+  "cover": "2026-12-04-post3-01.jpg",
+  "caption": "Votre site internet met plus de 3 secondes à s'afficher ? Sur mobile, vos visiteurs risquent de partir avant même de l'avoir vu.\n\nPour le savoir, faites le test gratuit de Google : cherchez « PageSpeed Insights » et collez l'adresse de votre site.\n\nLes causes les plus fréquentes d'un site lent :\n→ des photos trop lourdes, non compressées ;\n→ trop d'extensions ou un thème surchargé ;\n→ un hébergement bas de gamme.\n\nJe conçois des sites vitrines légers, rapides et pensés pour le mobile, pour les indépendants et les TPE du Vaucluse et d'ailleurs.\n\nVotre site vous semble lent ? Écrivez-moi « SITE » en message privé.\n\n#vitessesiteweb #sitevitrine #developpeurweb #avignon #vaucluse",
+  "alt": [
+   "Vidéo de 15 secondes au texte animé sur fond bleu nuit. Accroche : « Votre site met plus de 3 secondes à s'afficher ? Sur mobile, vos visiteurs n'attendent pas. » Puis : testez-le gratuitement avec PageSpeed Insights ; coupable numéro 1, les photos non compressées ; les autres freins, trop d'extensions, thème lourd, hébergement bas de gamme. Fin : « Un site rapide, ça se construit », bouton « Écrivez-moi SITE » en message privé."
+  ]
+ }
+}

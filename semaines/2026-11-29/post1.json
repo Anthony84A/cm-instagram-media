@@ -1,0 +1,9 @@
+[
+ {"type":"cover","tag":"checklist","title":"Votre site est-il [[en règle]] ?","subtitle":"Mentions légales, RGPD, cookies : **les 5 points à vérifier**, même pour un petit site vitrine."},
+ {"type":"tip","num":"01","title":"Des mentions légales complètes","text":"Nom ou raison sociale, **SIRET**, adresse, e-mail ou téléphone, et **les coordonnées de l'hébergeur**. Sur une page accessible depuis tout le site."},
+ {"type":"tip","num":"02","title":"Une politique de confidentialité","text":"Dès qu'un **formulaire de contact** collecte un nom ou un e-mail, expliquez quelles données vous gardez, pourquoi et combien de temps."},
+ {"type":"tip","num":"03","title":"Un bandeau cookies honnête","text":"Obligatoire pour les cookies de pub ou de suivi. Et selon la CNIL, **« Refuser » doit être aussi simple que « Accepter »**."},
+ {"type":"tip","num":"04","title":"Des CGV si vous vendez en ligne","text":"Prix, livraison, **droit de rétractation de 14 jours**, médiateur de la consommation : indispensables pour une boutique en ligne."},
+ {"type":"tip","num":"05","title":"Un formulaire qui va à l'essentiel","text":"Le RGPD impose de collecter **le minimum utile**. Nom, e-mail, message : bien souvent, cela suffit."},
+ {"type":"cta","title":"Enregistrez cette [[checklist]]","text":"Elle vous servira à vérifier votre site actuel, ou à **ne rien oublier** lors de sa création.","button":"Enregistrer ce post","note":"Développeur web · Vaucluse & Luberon"}
+]

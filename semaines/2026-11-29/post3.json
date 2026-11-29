@@ -1,0 +1,33 @@
+[
+ {
+  "type": "hook",
+  "size": 116,
+  "title": "Votre site met plus de [[3 secondes]] à s'afficher ?",
+  "subtitle": "Sur mobile, **vos visiteurs n'attendent pas.**"
+ },
+ {
+  "type": "tip",
+  "num": "01",
+  "title": "Testez-le gratuitement",
+  "text": "Cherchez **PageSpeed Insights** sur Google et collez l'adresse de votre site."
+ },
+ {
+  "type": "tip",
+  "num": "02",
+  "title": "Coupable n° 1 : les photos",
+  "text": "Des photos de plusieurs Mo, **non compressées**, ralentissent tout."
+ },
+ {
+  "type": "tip",
+  "num": "03",
+  "title": "Les autres freins",
+  "text": "Trop d'extensions, un thème trop lourd, **un hébergement bas de gamme**."
+ },
+ {
+  "type": "cta",
+  "title": "Un site [[rapide]], ça se construit",
+  "text": "Je conçois des sites **légers et pensés pour le mobile**.",
+  "button": "Écrivez-moi « SITE »",
+  "note": "En message privé · réponse sous 24 h"
+ }
+]

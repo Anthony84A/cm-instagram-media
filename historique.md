@@ -35,3 +35,16 @@ Outillage : `render.py --reel` remplace le compteur et le « Glissez → » par 
 Retours d'Anthony : a tout validé sans modification.
 Reel du 24 nov. : passé en publication manuelle pour y ajouter la musique (Tame Impala, « Loser »), car Metricool n'a pas accès au catalogue musical d'Instagram pour ce compte (erreur 403). Anthony l'a publié lui-même depuis Instagram, Metricool l'indique comme publié.
 À retenir : un Reel avec musique = publication manuelle (autoPublish false) ou publication directe dans Instagram. Pour automatiser la musique, il faudrait relier le compte Instagram à une Page Facebook.
+
+Débrief (au 29 nov.) :
+
+| Post | Portée | Vues | Likes | Comm. | Enreg. | Partages | Interactions | Taux | Abonnés |
+|---|---|---|---|---|---|---|---|---|---|
+| Reel Facebook (mar. 18 h) | 118 | 135 | 3 | 0 | 3 | 0 | 6 | 5,1 % | n. d. |
+| Domaine/hébergement (jeu. 10 h) | 12 | 36 | 5 | 0 | 0 | 0 | 5 | 41,7 % | 0 |
+| 5 étapes (ven. 10 h) | 10 | 31 | 2 | 0 | 0 | 0 | 2 | 20 % | 0 |
+
+Reel : 1,9 s de visionnage moyen sur 26 s, 94 % de « skip ». Compte : abonnés 1 022 → 1 017 (+5, −8) ; portée cumulée 147 (contre 120) ; vues 246 (contre 280) ; comptes ayant interagi 11 (contre 22).
+Mise à jour semaine du 16 nov. : 5 erreurs 49 comptes / 2 enreg. / 1 partage ; MAB 25 / 1 enreg. ; tarifs 20 / 1 enreg.
+Avis : le Reel est le meilleur post depuis le lancement (118 comptes, 2,4 fois le meilleur carrousel) et le seul à sortir du cercle des abonnés, mais l'accroche ne retient pas (départ avant 2 s). Les carrousels du jeudi et du vendredi ne touchent que 10 à 12 comptes, sans enregistrement ; le seul carrousel au-dessus de 40 comptes était un mardi.
+Ajustements : test 2 Reels + 1 carrousel ; Reels de 15 s avec la question en très gros dès la 1re image (sans logo) et un léger zoom dès 0 s ; carrousel « checklist » à enregistrer, le mardi à 10 h.

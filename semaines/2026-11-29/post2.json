@@ -1,0 +1,32 @@
+[
+ {
+  "type": "hook",
+  "title": "Introuvable sur [[Google Maps]] ?",
+  "subtitle": "Vos concurrents, eux, y sont. **Voici comment y apparaître.**"
+ },
+ {
+  "type": "tip",
+  "num": "01",
+  "title": "Créez votre fiche Google",
+  "text": "**Google Business Profile** : c'est gratuit, et c'est elle qui s'affiche sur Maps."
+ },
+ {
+  "type": "tip",
+  "num": "02",
+  "title": "Remplissez-la à 100 %",
+  "text": "Horaires, services, zone d'intervention et **vraies photos** de votre travail."
+ },
+ {
+  "type": "tip",
+  "num": "03",
+  "title": "Demandez des avis",
+  "text": "Envoyez le lien à chaque **client satisfait**, et répondez à chaque avis."
+ },
+ {
+  "type": "cta",
+  "title": "Faites-le [[cette semaine]]",
+  "text": "Enregistrez cette vidéo et suivez les 3 étapes.",
+  "button": "Enregistrer la vidéo",
+  "note": "Développeur web · Vaucluse & Luberon"
+ }
+]

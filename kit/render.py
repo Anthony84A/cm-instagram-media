@@ -1,6 +1,7 @@
-"""Gabarits Instagram d'Anthony Arniaud -> JPEG 1080x1350.
+"""Gabarits Instagram d'Anthony Arniaud -> JPEG 1080x1350 (1080x1920 avec --reel).
 Usage : python3 render.py spec.json sortie/ [--reel]
-spec.json = liste de slides : {"type": "cover|tip|realisation|cta", ...champs}
+spec.json = liste de slides : {"type": "cover|hook|tip|realisation|cta", ...champs}
+hook = 1re image d'un Reel (sans logo, titre géant, "size" optionnel en px)
 """
 import json, sys, base64, html, pathlib
 from playwright.sync_api import sync_playwright
@@ -59,13 +60,15 @@ e = html.escape
 def rich(t):  # **gras** et [[surligné]]
     import re
     t = re.sub(r"(\d) (\d{3})", "\\1\u00a0\\2", t)
-    for a, b in ((" €", "\u00a0€"), (" ?", "\u00a0?"), (" :", "\u00a0:"), (" !", "\u00a0!"), ("« ", "«\u00a0"), (" »", "\u00a0»"), ("dès ", "dès\u00a0")):
+    for a, b in ((" €", "\u00a0€"), (" ?", "\u00a0?"), (" :", "\u00a0:"), (" !", "\u00a0!"), (" %", "\u00a0%"), ("« ", "«\u00a0"), (" »", "\u00a0»"), ("dès ", "dès\u00a0")):
         t = t.replace(a, b)
     t = e(t)
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
     return re.sub(r"\[\[(.+?)\]\]", r'<span class="hl">\1</span>', t)
 
-REEL = False  # --reel : pied sans compteur ni « Glissez » (slides de Reel)
+REEL = False  # --reel : écrans 1080x1920 (Reel), pied sans compteur ni « Glissez »
+# marges hautes et basses agrandies : zones masquées par l'interface des Reels
+REEL_CSS = "body{height:1920px}.wrap{padding:230px 110px 400px 90px}h2{font-size:84px}p{font-size:46px}.num{font-size:240px}.btn{font-size:44px}"
 
 def foot(s, i, n):
     if REEL:
@@ -82,6 +85,10 @@ def slide(s, i, n):
         body = f'''{BRAND}<div style="margin-top:auto;margin-bottom:auto">
 <div class="tag">&lt;{e(s.get("tag","conseil"))} /&gt;</div><h1 style="margin-top:36px">{rich(s["title"])}</h1>
 <p style="margin-top:44px">{rich(s.get("subtitle",""))}</p></div>'''
+    elif t == "hook":  # accroche de Reel : pas de logo, question en très gros
+        body = f'''<div style="margin-top:auto;margin-bottom:auto">
+<h1 style="font-size:{s.get("size",130)}px">{rich(s["title"])}</h1>
+<p style="margin-top:50px;font-size:44px">{rich(s.get("subtitle",""))}</p></div>'''
     elif t == "tip":
         body = f'''{BRAND}<div style="margin-top:auto;margin-bottom:auto"><div class="num">{e(str(s["num"]))}</div>
 <h2 style="margin-top:20px">{rich(s["title"])}</h2><p style="margin-top:40px">{rich(s["text"])}</p></div>'''
@@ -99,7 +106,8 @@ def slide(s, i, n):
 <p style="margin-top:40px;font-family:'JetBrains Mono';font-size:28px;color:var(--cyan)">{e(s.get("note","Réponse sous 24 h · lien en bio"))}</p></div>'''
     else:
         raise ValueError(t)
-    return f'<!doctype html><html><head><meta charset="utf-8"><style>{FONT_CSS}{CSS}</style></head><body><div class="bg"></div><div class="grid"></div><div class="wrap">{body}{foot(s,i,n)}</div></body></html>'
+    css = CSS + (REEL_CSS if REEL else "")
+    return f'<!doctype html><html><head><meta charset="utf-8"><style>{FONT_CSS}{css}</style></head><body><div class="bg"></div><div class="grid"></div><div class="wrap">{body}{foot(s,i,n)}</div></body></html>'
 
 def main(spec_path, out_dir):
     slides = json.loads(pathlib.Path(spec_path).read_text())
@@ -108,7 +116,7 @@ def main(spec_path, out_dir):
         import os
         exe = "/usr/bin/google-chrome"
         b = p.chromium.launch(executable_path=exe) if os.path.exists(exe) else p.chromium.launch()
-        pg = b.new_page(viewport={"width": 1080, "height": 1350})
+        pg = b.new_page(viewport={"width": 1080, "height": 1920 if REEL else 1350})
         for i, s in enumerate(slides, 1):
             pg.set_content(slide(s, i, len(slides)), wait_until="load")
             pg.evaluate("document.fonts.ready")
