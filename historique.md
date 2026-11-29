@@ -62,3 +62,4 @@ Meilleurs créneaux Metricool : ven. 10 h, mer. 10 h, jeu. 10 h ; le soir, jeu. 
 Outillage : `render.py` a un type « hook » (accroche de Reel) et `--reel` produit désormais des écrans 1080×1920. Montage ffmpeg : zoom de 1,10 à 1,00 sur la 1re image, enchaînements « slideleft » de 0,3 s, piste audio muette.
 Retours d'Anthony : a tout validé sans modification. Les Reels sont testés sans musique cette semaine (publication automatique) pour voir l'effet.
 À comparer au prochain débrief : la portée et la rétention des Reels muets (accroche courte) par rapport au Reel du 24 nov. avec musique ; l'enregistrement du carrousel checklist.
+Musique : la Page Facebook est déjà liée au compte Instagram, mais la marque Metricool n'a que la connexion Instagram (aucun Facebook). Piste : connecter aussi la Page Facebook dans Metricool, ou reconnecter Instagram en passant par Facebook. Ensuite, tester `audioConfiguration` sur le prochain Reel.
