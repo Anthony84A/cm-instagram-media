@@ -48,3 +48,17 @@ Reel : 1,9 s de visionnage moyen sur 26 s, 94 % de « skip ». Compte : abonnés
 Mise à jour semaine du 16 nov. : 5 erreurs 49 comptes / 2 enreg. / 1 partage ; MAB 25 / 1 enreg. ; tarifs 20 / 1 enreg.
 Avis : le Reel est le meilleur post depuis le lancement (118 comptes, 2,4 fois le meilleur carrousel) et le seul à sortir du cercle des abonnés, mais l'accroche ne retient pas (départ avant 2 s). Les carrousels du jeudi et du vendredi ne touchent que 10 à 12 comptes, sans enregistrement ; le seul carrousel au-dessus de 40 comptes était un mardi.
 Ajustements : test 2 Reels + 1 carrousel ; Reels de 15 s avec la question en très gros dès la 1re image (sans logo) et un léger zoom dès 0 s ; carrousel « checklist » à enregistrer, le mardi à 10 h.
+
+## Semaine du 30 novembre 2026
+
+| Date | Pilier | Format | Sujet |
+|---|---|---|---|
+| Mar. 1er déc., 10 h | Pédagogie | Carrousel 7 slides | Votre site est-il en règle ? (mentions légales, RGPD, cookies : checklist) |
+| Mer. 2 déc., 18 h | Pédagogie | Reel 15 s (texte animé, muet) | Introuvable sur Google Maps ? (fiche Google Business Profile en 3 étapes) |
+| Ven. 4 déc., 10 h | Expertise | Reel 15 s (texte animé, muet) | Votre site met plus de 3 secondes à s'afficher ? |
+
+Enseignements appliqués (stats du 31 oct. au 29 nov.) : le Reel touche 2 à 10 fois plus de comptes que les carrousels, mais l'accroche du 24 nov. ne retenait pas (1,9 s de visionnage moyen). Donc test 2 Reels + 1 carrousel, des Reels courts avec une accroche géante et sans logo sur la 1re image, et un carrousel « checklist » le mardi à 10 h. Les Reels sont testés à 18 h (mer.) et à 10 h (ven.).
+Meilleurs créneaux Metricool : ven. 10 h, mer. 10 h, jeu. 10 h ; le soir, jeu. et mer. vers 18 h.
+Outillage : `render.py` a un type « hook » (accroche de Reel) et `--reel` produit désormais des écrans 1080×1920. Montage ffmpeg : zoom de 1,10 à 1,00 sur la 1re image, enchaînements « slideleft » de 0,3 s, piste audio muette.
+Retours d'Anthony : a tout validé sans modification. Les Reels sont testés sans musique cette semaine (publication automatique) pour voir l'effet.
+À comparer au prochain débrief : la portée et la rétention des Reels muets (accroche courte) par rapport au Reel du 24 nov. avec musique ; l'enregistrement du carrousel checklist.
