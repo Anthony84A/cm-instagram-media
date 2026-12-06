@@ -86,7 +86,13 @@ def slide(s, i, n):
 <div class="tag">&lt;{e(s.get("tag","conseil"))} /&gt;</div><h1 style="margin-top:36px">{rich(s["title"])}</h1>
 <p style="margin-top:44px">{rich(s.get("subtitle",""))}</p></div>'''
     elif t == "hook":  # accroche de Reel : pas de logo, question en très gros
-        body = f'''<div style="margin-top:auto;margin-bottom:auto">
+        bar = ""
+        if s.get("bar"):  # barre d'adresse factice avec alerte (ex. « Non sécurisé »)
+            bar = f'''<div class="browser" style="margin-bottom:70px"><div class="bar" style="height:96px;gap:16px;padding:0 32px">
+<span class="dot"></span><span class="dot"></span><span class="dot"></span>
+<span style="margin-left:24px;display:flex;align-items:center;gap:14px;background:var(--void);border-radius:999px;padding:12px 28px;font-family:'JetBrains Mono';font-size:30px">
+<span style="color:#ff6b6b">⚠ {e(s["bar"])}</span><span style="color:var(--dim)">{e(s.get("url","votre-site.fr"))}</span></span></div></div>'''
+        body = f'''<div style="margin-top:auto;margin-bottom:auto">{bar}
 <h1 style="font-size:{s.get("size",130)}px">{rich(s["title"])}</h1>
 <p style="margin-top:50px;font-size:44px">{rich(s.get("subtitle",""))}</p></div>'''
     elif t == "tip":

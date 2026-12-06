@@ -1,0 +1,49 @@
+{
+ "post1": {
+  "date": "2026-12-08T18:00:00",
+  "type": "REEL",
+  "media": [
+   "2026-12-08-post1-reel.mp4"
+  ],
+  "cover": "2026-12-08-post1-01.jpg",
+  "caption": "Votre site internet affiche « Non sécurisé » dans la barre d'adresse ? Vos visiteurs le voient aussi, souvent avant même de lire votre page.\n\nCe message apparaît quand le site n'a pas de certificat SSL (le fameux « https » et son cadenas) :\n→ c'est lui qui chiffre les échanges entre le visiteur et votre site, par exemple quand il remplit votre formulaire de contact ;\n→ beaucoup d'hébergeurs le proposent gratuitement (Let's Encrypt), encore faut-il l'activer ;\n→ il doit se renouveler automatiquement, sinon l'alerte revient.\n\nC'est typiquement le genre de détail que je surveille dans la maintenance des sites que je suis, pour les artisans et TPE du Vaucluse et d'ailleurs.\n\nSuivez @a_arniaud pour recevoir un conseil web concret chaque semaine.\n\n#certificatssl #securiteweb #siteinternet #developpeurweb #vaucluse",
+  "alt": [
+   "Vidéo de 12 secondes au texte animé sur fond bleu nuit. Elle s'ouvre sur une barre d'adresse de navigateur affichant en rouge « Non sécurisé, votre-site.fr », avec l'accroche « Votre site affiche « Non sécurisé » ? Vos visiteurs, eux, le voient tout de suite. » Trois points défilent : il manque le certificat SSL, qui chiffre les échanges et affiche le cadenas ; il est souvent déjà inclus gratuitement chez l'hébergeur (Let's Encrypt), encore faut-il l'activer ; il doit se renouveler automatiquement. Fin : « Un conseil web chaque semaine », bouton « Suivre @a_arniaud »."
+  ]
+ },
+ "post2": {
+  "date": "2026-12-10T10:00:00",
+  "type": "POST",
+  "media": [
+   "2026-12-10-post2-01.jpg",
+   "2026-12-10-post2-02.jpg",
+   "2026-12-10-post2-03.jpg",
+   "2026-12-10-post2-04.jpg",
+   "2026-12-10-post2-05.jpg",
+   "2026-12-10-post2-06.jpg",
+   "2026-12-10-post2-07.jpg"
+  ],
+  "caption": "Wix, WordPress ou site sur mesure : quelle solution choisir pour votre site internet ? Le comparatif honnête, sans jargon.\n\n① Les constructeurs (Wix, Squarespace…) : rapides à prendre en main, avec un abonnement mensuel tout compris. Mais moins de liberté, et votre site reste chez la plateforme.\n② WordPress : la solution la plus répandue, très souple grâce aux thèmes et extensions. Elle demande en revanche des mises à jour régulières pour rester sûre et rapide.\n③ Le sur-mesure : un site codé pour vous, léger, au design unique, avec des fonctions adaptées à votre métier. Il faut un développeur pour le faire évoluer.\n\nLa bonne question : qui mettra à jour le site, et que doit-il faire (présenter, vendre, gérer) ? Il n'y a pas de mauvais choix, seulement un choix mal adapté à votre budget, votre temps et vos objectifs.\n\nVous connaissez un artisan ou un commerçant qui hésite ? Envoyez-lui ce comparatif.\n\n#creationsiteinternet #wordpress #sitevitrine #developpeurweb #luberon",
+  "alt": [
+   "Couverture sur fond bleu nuit, étiquette « comparatif » : « Wix, WordPress ou sur mesure ? ». Sous-titre : trois façons d'avoir un site internet, laquelle vous correspond vraiment ?",
+   "Point 01 : Wix, Squarespace, les constructeurs. Prise en main rapide, abonnement mensuel tout compris. En contrepartie : moins de liberté, et le site reste chez la plateforme.",
+   "Point 02 : WordPress, le plus répandu. Des milliers de thèmes et d'extensions, très souple, mais il demande des mises à jour régulières pour rester sûr et rapide.",
+   "Point 03 : le sur-mesure, un site codé pour vous. Design unique, site léger, fonctions taillées pour votre métier. En revanche, il faut un développeur pour le faire évoluer.",
+   "Point 04 : la bonne question à vous poser. Qui va mettre à jour le site, vous ou un pro ? Et que doit-il faire : présenter, vendre, gérer ?",
+   "Point 05 : pas de mauvais choix, seulement un choix mal adapté à votre budget, votre temps et vos objectifs.",
+   "Dernière slide : « Quelqu'un hésite autour de vous ? Envoyez-lui ce comparatif, il lui fera gagner du temps. » Bouton bleu « Partager ce post ». Développeur web, Vaucluse et Luberon."
+  ]
+ },
+ "post3": {
+  "date": "2026-12-11T10:00:00",
+  "type": "REEL",
+  "media": [
+   "2026-12-11-post3-reel.mp4"
+  ],
+  "cover": "2026-12-11-post3-01.jpg",
+  "caption": "Un projet de site internet pour 2027 ? Voici les 3 choses à préparer avant de contacter un développeur web.\n\n1. Vos textes, même bruts : qui vous êtes, ce que vous proposez, où vous intervenez (Pertuis, Apt, tout le Luberon…). Pas besoin qu'ils soient parfaits, on les retravaille ensemble.\n2. Vos photos et votre logo : de vraies photos de votre travail valent toujours mieux que des images de banque.\n3. Deux ou trois sites qui vous plaisent : pour le style, l'ambiance ou les fonctions. C'est le meilleur moyen de se comprendre vite.\n\nAvec ça, le devis est plus précis et le projet démarre plus vite.\n\nVous voulez lancer votre site en début d'année ? Écrivez-moi « SITE » en message privé, je vous réponds sous 24 h.\n\n#creationsiteinternet #siteinternet #entrepreneur #luberon #vaucluse",
+  "alt": [
+   "Vidéo de 12 secondes au texte animé sur fond bleu nuit. Accroche : « Un site en projet pour 2027 ? Préparez ces 3 choses avant d'appeler un développeur. » Trois points défilent : vos textes, même bruts (qui vous êtes, ce que vous proposez, où vous intervenez) ; vos photos et votre logo, de vraies photos valent mieux que des images de banque ; 2 ou 3 sites qui vous plaisent, pour le style, l'ambiance, les fonctions. Fin : « On en parle avant janvier ? », bouton « Écrivez-moi SITE » en message privé, réponse sous 24 h."
+  ]
+ }
+}

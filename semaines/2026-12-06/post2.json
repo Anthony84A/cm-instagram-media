@@ -1,0 +1,9 @@
+[
+ {"type":"cover","tag":"comparatif","title":"Wix, WordPress ou [[sur mesure]] ?","subtitle":"Trois façons d'avoir un site internet. **Laquelle vous correspond vraiment ?**"},
+ {"type":"tip","num":"01","title":"Wix, Squarespace : les constructeurs","text":"Prise en main rapide, **abonnement mensuel** tout compris. En contrepartie : moins de liberté, et votre site **reste chez la plateforme**."},
+ {"type":"tip","num":"02","title":"WordPress : le plus répandu","text":"Des milliers de thèmes et d'extensions, **très souple**. Mais il demande des **mises à jour régulières** pour rester sûr et rapide."},
+ {"type":"tip","num":"03","title":"Le sur-mesure : un site codé pour vous","text":"Design unique, **site léger**, fonctions taillées pour votre métier. En revanche, il faut un développeur pour le faire évoluer."},
+ {"type":"tip","num":"04","title":"La bonne question à vous poser","text":"Qui va **mettre à jour** le site, vous ou un pro ? Et que doit-il faire : **présenter, vendre, gérer** ?"},
+ {"type":"tip","num":"05","title":"Pas de mauvais choix","text":"Seulement un choix **mal adapté** à votre budget, votre temps et vos objectifs."},
+ {"type":"cta","title":"Quelqu'un hésite [[autour de vous]] ?","text":"Envoyez-lui ce comparatif : il lui fera **gagner du temps**.","button":"Partager ce post","note":"Développeur web · Vaucluse & Luberon"}
+]

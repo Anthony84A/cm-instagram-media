@@ -1,0 +1,7 @@
+[
+ {"type":"hook","size":120,"bar":"Non sécurisé","url":"votre-site.fr","title":"Votre site affiche [[« Non sécurisé »]] ?","subtitle":"Vos visiteurs, eux, **le voient tout de suite.**"},
+ {"type":"tip","num":"01","title":"Il manque le certificat SSL","text":"C'est lui qui **chiffre les échanges** et affiche le cadenas dans la barre d'adresse."},
+ {"type":"tip","num":"02","title":"Souvent déjà inclus","text":"Beaucoup d'hébergeurs l'offrent **gratuitement** (Let's Encrypt). Encore faut-il l'activer."},
+ {"type":"tip","num":"03","title":"Et il doit se renouveler","text":"Un certificat expiré, et l'alerte revient. **Vérifiez le renouvellement automatique.**"},
+ {"type":"cta","title":"Un conseil web [[chaque semaine]]","text":"Pour un site **sûr, rapide et visible**.","button":"Suivre @a_arniaud","note":"Développeur web · Vaucluse & Luberon"}
+]

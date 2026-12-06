@@ -63,3 +63,17 @@ Outillage : `render.py` a un type « hook » (accroche de Reel) et `--reel` prod
 Retours d'Anthony : a tout validé sans modification. Les Reels sont testés sans musique cette semaine (publication automatique) pour voir l'effet.
 À comparer au prochain débrief : la portée et la rétention des Reels muets (accroche courte) par rapport au Reel du 24 nov. avec musique ; l'enregistrement du carrousel checklist.
 Musique : la Page Facebook est déjà liée au compte Instagram, mais la marque Metricool n'a que la connexion Instagram (aucun Facebook). Piste : connecter aussi la Page Facebook dans Metricool, ou reconnecter Instagram en passant par Facebook. Ensuite, tester `audioConfiguration` sur le prochain Reel.
+
+Débrief (au 6 déc.) :
+
+| Post | Portée | Vues | Likes | Comm. | Enreg. | Partages | Interactions | Taux | Abonnés |
+|---|---|---|---|---|---|---|---|---|---|
+| Checklist en règle (mar. 10 h) | 15 | 41 | 6 | 0 | 0 | 0 | 6 | 40 % | 0 |
+| Reel Google Maps (mer. 18 h) | 112 | 142 | 7 | 0 | 0 | 0 | 7 | 6,3 % | n. d. |
+| Reel 3 secondes (ven. 10 h) | 113 | 127 | 3 | 0 | 1 | 0 | 4 | 3,5 % | n. d. |
+
+Rétention des Reels (15 s, muets) : Google Maps 2,7 s de visionnage moyen, 84 % de « skip » ; 3 secondes 2,6 s, 75 % de « skip » (contre 2,1 s et 93 % pour le Reel du 24 nov. avec musique).
+Compte (30 nov. → 5 déc.) : abonnés 1 015 → 1 017 (+4, −5 selon Metricool, chiffres légèrement incohérents) ; portée cumulée 245 (contre 148) ; vues 372 (contre 261) ; comptes ayant interagi 16 (contre 11).
+30 jours (6 nov. → 6 déc.) : 561 comptes touchés, 946 vues, 52 comptes ayant interagi ; portée moyenne 115 par Reel contre 23 par carrousel.
+Avis : les Reels plafonnent tous vers 110-120 comptes, avec ou sans musique, à 10 h comme à 18 h : c'est le moteur de portée (7 fois un carrousel). L'accroche plus courte a nettement réduit le « skip » (93 → 84 → 75 %), mais on perd encore 3 personnes sur 4 avant 3 s. La checklist n'a généré aucun enregistrement : le mardi n'était pas la cause du bon score de « 5 erreurs » (effet lancement probable). Aucun abonné gagné grâce aux posts depuis le lancement.
+Ajustements : 1) garder 2 Reels + 1 carrousel ; 2) Reels raccourcis à 12 s, avec un élément visuel concret dès la 1re image (barre d'adresse, etc.) et une accroche de 6 mots maximum ; 3) tester d'autres demandes d'action : « Suivez @a_arniaud » sur un Reel (abonnés), « Envoyez-le à quelqu'un » sur le carrousel (partages).
