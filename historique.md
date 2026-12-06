@@ -77,3 +77,18 @@ Compte (30 nov. → 5 déc.) : abonnés 1 015 → 1 017 (+4, −5 selon Metricoo
 30 jours (6 nov. → 6 déc.) : 561 comptes touchés, 946 vues, 52 comptes ayant interagi ; portée moyenne 115 par Reel contre 23 par carrousel.
 Avis : les Reels plafonnent tous vers 110-120 comptes, avec ou sans musique, à 10 h comme à 18 h : c'est le moteur de portée (7 fois un carrousel). L'accroche plus courte a nettement réduit le « skip » (93 → 84 → 75 %), mais on perd encore 3 personnes sur 4 avant 3 s. La checklist n'a généré aucun enregistrement : le mardi n'était pas la cause du bon score de « 5 erreurs » (effet lancement probable). Aucun abonné gagné grâce aux posts depuis le lancement.
 Ajustements : 1) garder 2 Reels + 1 carrousel ; 2) Reels raccourcis à 12 s, avec un élément visuel concret dès la 1re image (barre d'adresse, etc.) et une accroche de 6 mots maximum ; 3) tester d'autres demandes d'action : « Suivez @a_arniaud » sur un Reel (abonnés), « Envoyez-le à quelqu'un » sur le carrousel (partages).
+
+## Semaine du 7 décembre 2026
+
+| Date | Pilier | Format | Sujet |
+|---|---|---|---|
+| Mar. 8 déc., 18 h | Expertise | Reel 12 s (texte animé, muet) | « Non sécurisé » à côté de votre site ? (certificat SSL, cadenas) |
+| Jeu. 10 déc., 10 h | Pédagogie | Carrousel 7 slides | Wix, WordPress ou sur mesure : lequel choisir ? |
+| Ven. 11 déc., 10 h | Coulisses / appel à l'action | Reel 12 s (texte animé, muet) | Un site en projet pour 2027 ? Les 3 choses à préparer |
+
+Enseignements appliqués (stats du 6 nov. au 6 déc.) : Reels ≈ 115 comptes contre ≈ 23 pour un carrousel, donc 2 Reels + 1 carrousel. Le « skip » baisse avec des accroches courtes (93 → 84 → 75 %) : Reels raccourcis à 12 s (5 écrans de 2,5 s), accroche de 6 mots max et élément visuel concret dès la 1re image. Nouveau créneau testé : mardi 18 h.
+Tests de la semaine : demande d'action « Suivez @a_arniaud » (Reel du mardi : gagne-t-on des abonnés ?) et « Envoyez-lui ce comparatif » (carrousel : partages au lieu d'enregistrements).
+Outillage : le type « hook » de `render.py` accepte `bar` (+ `url`) pour afficher une barre d'adresse factice avec une alerte rouge. Montage ffmpeg : `-framerate 30`, `settb=AVTB` sur chaque entrée (sinon xfade coupe la vidéo à 3 s), zoom 1,10 → 1,00 sur la 1re image, enchaînements « slideleft » de 0,3 s, piste muette.
+Retours d'Anthony : a tout validé sans modification. Reels sans musique, publication automatique.
+Metricool : posts 456663677 (mar.), 456663694 (jeu.), 456663711 (ven.), tous en autoPublish.
+À comparer au prochain débrief : abonnés gagnés par le Reel « Suivez-moi », partages du carrousel, rétention des Reels de 12 s avec visuel d'accroche, effet du mardi 18 h.
