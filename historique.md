@@ -106,3 +106,19 @@ Compte (7 → 12 déc.) : abonnés 1 017 → 1 010 (+2, −9) ; portée cumulée
 30 jours (13 nov. → 12 déc.) : 775 comptes touchés, 1 353 vues, 64 comptes ayant interagi, abonnés +19 / −45 ; portée moyenne 117 par Reel contre 24 par carrousel.
 Avis : le visuel concret dans l'accroche (fausse barre d'adresse avec alerte rouge) a donné la meilleure rétention et le premier partage sur un Reel ; l'accroche en texte seul (2027) retombe à 91 % de « skip ». Le comparatif est le meilleur carrousel depuis le lancement (3 enregistrements, 11 interactions), mais « Envoyez-lui » n'a produit aucun partage. « Suivez @a_arniaud » : aucun abonné gagné. Érosion lente des abonnés (≈ −5 par semaine depuis le lancement), probablement un tri d'abonnés peu ciblés. Les Reels plafonnent à 110-120 comptes, à 10 h comme à 18 h.
 Ajustements : 1) chaque Reel s'ouvre sur une maquette concrète du problème (téléphone, résultat Google…), plus d'accroche en texte seul ; 2) carrousel au format comparatif avec « Enregistrez » ; 3) publier avant le creux des fêtes, sans week-end (mar. 18 h, mer. 10 h, ven. 10 h).
+
+## Semaine du 14 décembre 2026
+
+| Date | Pilier | Format | Sujet |
+|---|---|---|---|
+| Mar. 15 déc., 18 h | Pédagogie | Reel 12 s (texte animé, muet) | Votre site sur téléphone : le test en 10 secondes (site adapté au mobile) |
+| Mer. 16 déc., 10 h | Pédagogie | Carrousel 7 slides | Landing page, site vitrine ou boutique en ligne : lequel choisir ? |
+| Ven. 18 déc., 10 h | Expertise | Reel 12 s (texte animé, muet) | Votre site s'appelle « Accueil » sur Google ? (balise titre et description) |
+
+Enseignements appliqués (stats du 13 nov. au 12 déc.) : le visuel concret dans l'accroche (barre « Non sécurisé ») a donné la meilleure rétention (71,5 % de « skip ») contre 91 % pour une accroche en texte seul. Donc chaque Reel s'ouvre sur une maquette du problème. Le comparatif est le meilleur carrousel (3 enregistrements) : on reprend ce format avec « Enregistrez ». Sans prix, pour ne pas refaire le post tarifs du 21 nov. Pas de week-end, publication avant le creux des fêtes.
+Tests de la semaine : trois demandes d'action différentes, « Enregistrez ce Reel » (post 1), « Enregistrez ce comparatif » (post 2), « Écrivez-moi GOOGLE » en message privé (post 3). Les messages privés « GOOGLE » sont à signaler par Anthony.
+Outillage : le type « hook » de `render.py` accepte `mock: "phone"` (téléphone avec un site qui déborde) et `mock: "serp"` (faux résultat de recherche, champs `query`, `url`, `result`, `desc`). Reels montés comme la semaine précédente (5 écrans, 11,8 s, slideleft 0,3 s, zoom sur la 1re image, piste muette) ; miniature personnalisée via `videoThumbnailUrl`.
+Retours d'Anthony : a tout validé sans modification. Reels sans musique, publication automatique.
+Metricool : posts 466507764 (mar.), 466508117 (mer.), 466508134 (ven.), tous en autoPublish.
+À suivre : pas de post « réalisation » depuis le 19 nov. ; demander si le site d'Emilie est livré, ou prévoir un post sur la boutique MAB en janvier.
+À comparer au prochain débrief : rétention des Reels à maquette (téléphone, résultat Google) par rapport à « Non sécurisé » ; enregistrements du comparatif ; messages « GOOGLE » reçus ; effet de la semaine avant Noël sur la portée.
