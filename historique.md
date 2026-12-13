@@ -122,3 +122,4 @@ Retours d'Anthony : a tout validé sans modification. Reels sans musique, public
 Metricool : posts 466507764 (mar.), 466508117 (mer.), 466508134 (ven.), tous en autoPublish.
 À suivre : pas de post « réalisation » depuis le 19 nov. ; demander si le site d'Emilie est livré, ou prévoir un post sur la boutique MAB en janvier.
 À comparer au prochain débrief : rétention des Reels à maquette (téléphone, résultat Google) par rapport à « Non sécurisé » ; enregistrements du comparatif ; messages « GOOGLE » reçus ; effet de la semaine avant Noël sur la portée.
+Retour d'Anthony (13 déc.) : aucun message privé ni demande de contact reçu depuis le début des posts hebdomadaires (16 nov.). À reprendre dans chaque débrief : demandes de contact à 0 pour l'instant.
