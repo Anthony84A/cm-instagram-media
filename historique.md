@@ -92,3 +92,17 @@ Outillage : le type « hook » de `render.py` accepte `bar` (+ `url`) pour affic
 Retours d'Anthony : a tout validé sans modification. Reels sans musique, publication automatique.
 Metricool : posts 456663677 (mar.), 456663694 (jeu.), 456663711 (ven.), tous en autoPublish.
 À comparer au prochain débrief : abonnés gagnés par le Reel « Suivez-moi », partages du carrousel, rétention des Reels de 12 s avec visuel d'accroche, effet du mardi 18 h.
+
+Débrief (au 13 déc.) :
+
+| Post | Portée | Vues | Likes | Comm. | Enreg. | Partages | Interactions | Taux | Abonnés |
+|---|---|---|---|---|---|---|---|---|---|
+| Reel « Non sécurisé » (mar. 18 h) | 119 | 133 | 6 | 0 | 2 | 1 | 9 | 7,6 % | n. d. |
+| Wix / WordPress / sur mesure (jeu. 10 h) | 17 | 63 | 8 | 0 | 3 | 0 | 11 | 64,7 % | 0 |
+| Reel « Site pour 2027 » (ven. 10 h) | 111 | 129 | 3 | 0 | 0 | 0 | 3 | 2,7 % | n. d. |
+
+Rétention : « Non sécurisé » 2,9 s de visionnage moyen, 71,5 % de « skip » (record) ; « 2027 » 1,8 s, 91,2 % de « skip » (le pire).
+Compte (7 → 12 déc.) : abonnés 1 017 → 1 010 (+2, −9) ; portée cumulée 253 (contre 247) ; vues 429 (contre 373) ; comptes ayant interagi 15 (contre 16).
+30 jours (13 nov. → 12 déc.) : 775 comptes touchés, 1 353 vues, 64 comptes ayant interagi, abonnés +19 / −45 ; portée moyenne 117 par Reel contre 24 par carrousel.
+Avis : le visuel concret dans l'accroche (fausse barre d'adresse avec alerte rouge) a donné la meilleure rétention et le premier partage sur un Reel ; l'accroche en texte seul (2027) retombe à 91 % de « skip ». Le comparatif est le meilleur carrousel depuis le lancement (3 enregistrements, 11 interactions), mais « Envoyez-lui » n'a produit aucun partage. « Suivez @a_arniaud » : aucun abonné gagné. Érosion lente des abonnés (≈ −5 par semaine depuis le lancement), probablement un tri d'abonnés peu ciblés. Les Reels plafonnent à 110-120 comptes, à 10 h comme à 18 h.
+Ajustements : 1) chaque Reel s'ouvre sur une maquette concrète du problème (téléphone, résultat Google…), plus d'accroche en texte seul ; 2) carrousel au format comparatif avec « Enregistrez » ; 3) publier avant le creux des fêtes, sans week-end (mar. 18 h, mer. 10 h, ven. 10 h).

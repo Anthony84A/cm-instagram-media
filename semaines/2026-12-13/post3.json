@@ -1,0 +1,7 @@
+[
+ {"type":"hook","mock":"serp","size":112,"query":"plombier pertuis","url":"votre-site.fr","result":"Accueil","title":"Votre site s'appelle [[« Accueil »]] ?","subtitle":"Sur Google, **personne ne clique.**"},
+ {"type":"tip","num":"01","title":"C'est la balise titre","text":"Le titre bleu cliquable. Écrivez **votre métier + votre ville**, pour chaque page."},
+ {"type":"tip","num":"02","title":"Ajoutez une description","text":"Deux lignes qui disent **ce que vous faites** et donnent **envie de cliquer**."},
+ {"type":"tip","num":"03","title":"Vérifiez le vôtre","text":"Tapez **votre métier et votre ville** sur Google. Votre site apparaît-il, et comment ?"},
+ {"type":"cta","title":"Votre résultat [[vous déçoit]] ?","text":"Je vous dis **ce qui bloque** et comment le corriger.","button":"Écrivez-moi « GOOGLE »","note":"En message privé · réponse sous 24 h"}
+]

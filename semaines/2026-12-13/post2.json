@@ -1,0 +1,9 @@
+[
+ {"type":"cover","tag":"comparatif","title":"Landing page, vitrine ou [[boutique]] ?","subtitle":"Trois types de sites internet. **Lequel vous faut-il vraiment ?**"},
+ {"type":"tip","num":"01","title":"La landing page : une page, un but","text":"Une seule page pour **une seule action** : appeler, réserver, s'inscrire. Idéale pour **lancer une offre** ou un événement."},
+ {"type":"tip","num":"02","title":"Le site vitrine : vous présenter","text":"Plusieurs pages : **services, réalisations, à propos, contact**. Pour rassurer vos clients et **être trouvé sur Google**."},
+ {"type":"tip","num":"03","title":"La boutique en ligne : vendre","text":"Catalogue, **paiement en ligne**, livraisons. Plus puissante, mais demande du suivi : **produits, stocks, commandes**."},
+ {"type":"tip","num":"04","title":"Comment trancher ?","text":"Que doit faire votre visiteur ? **Vous appeler** → landing page. **Vous découvrir** → vitrine. **Acheter** → boutique."},
+ {"type":"tip","num":"05","title":"Et rien n'est figé","text":"On peut **commencer simple** et faire évoluer le site ensuite, au rythme de votre activité."},
+ {"type":"cta","title":"Enregistrez ce [[comparatif]]","text":"Il vous servira **le jour où vous lancez** votre projet de site.","button":"Enregistrer le post","note":"Développeur web · Vaucluse & Luberon"}
+]

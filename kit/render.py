@@ -92,6 +92,23 @@ def slide(s, i, n):
 <span class="dot"></span><span class="dot"></span><span class="dot"></span>
 <span style="margin-left:24px;display:flex;align-items:center;gap:14px;background:var(--void);border-radius:999px;padding:12px 28px;font-family:'JetBrains Mono';font-size:30px">
 <span style="color:#ff6b6b">⚠ {e(s["bar"])}</span><span style="color:var(--dim)">{e(s.get("url","votre-site.fr"))}</span></span></div></div>'''
+        if s.get("mock") == "phone":  # téléphone affichant un site mal adapté au mobile
+            bar = '''<div style="display:flex;justify-content:center;margin-bottom:70px"><div style="width:400px;height:660px;border-radius:56px;border:14px solid #2a3654;background:#f3f5f9;position:relative;overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.5)">
+<div style="position:absolute;top:14px;left:50%;transform:translateX(-50%);width:110px;height:26px;border-radius:999px;background:#2a3654"></div>
+<div style="position:absolute;top:60px;left:20px;width:620px;font-family:Poppins;font-weight:700;font-size:15px;color:#33405c;display:flex;gap:26px;white-space:nowrap">ACCUEIL&nbsp;&nbsp;SERVICES&nbsp;&nbsp;RÉALISATIONS&nbsp;&nbsp;TARIFS&nbsp;&nbsp;CONTACT</div>
+<div style="position:absolute;top:110px;left:20px;width:640px;font-family:Poppins;font-weight:700;font-size:56px;line-height:1.05;color:#1c2740">Bienvenue sur notre site</div>
+<div style="position:absolute;top:250px;left:20px;width:600px">''' + "".join(f'<div style="height:7px;margin:9px 0;border-radius:4px;background:#b9c1d1;width:{w}%"></div>' for w in (96,90,98,84,93,70,95,88,60)) + '''</div>
+<div style="position:absolute;top:400px;left:20px;width:520px;height:150px;border-radius:10px;background:linear-gradient(135deg,#9fb3d9,#c9d3e6)"></div>
+<div style="position:absolute;bottom:22px;left:20px;right:20px;height:10px;border-radius:5px;background:#d5dbe6"><div style="width:42%;height:100%;border-radius:5px;background:#8a95ab"></div></div>
+<div style="position:absolute;top:200px;right:14px;background:#ff6b6b;color:#fff;font-family:'JetBrains Mono';font-size:22px;padding:8px 16px;border-radius:999px;transform:rotate(-6deg)">⚠ ça déborde</div>
+</div></div>'''
+        if s.get("mock") == "serp":  # résultat de recherche raté (titre « Accueil », pas de description)
+            bar = f'''<div class="card" style="margin-bottom:70px;padding:40px 44px;box-shadow:0 40px 80px rgba(0,0,0,.5)">
+<div style="display:flex;align-items:center;gap:16px;background:var(--void);border:1px solid var(--line-strong);border-radius:999px;padding:18px 30px;font-size:30px;color:var(--dim)">🔍&nbsp;{e(s.get("query","votre métier + votre ville"))}</div>
+<div style="margin-top:40px;display:flex;align-items:center;gap:16px"><span style="width:44px;height:44px;border-radius:50%;background:var(--surface2);border:1px solid var(--line-strong)"></span>
+<span style="font-size:26px;color:var(--dim)">{e(s.get("url","votre-site.fr"))}</span></div>
+<div style="margin-top:14px;font-size:50px;color:#8ab4f8;font-weight:500">{e(s.get("result","Accueil"))} <span style="font-family:'JetBrains Mono';font-size:24px;color:#ff6b6b;vertical-align:middle">⚠ titre vide</span></div>
+<div style="margin-top:12px;font-size:28px;line-height:1.4;color:var(--soft)">{e(s.get("desc","Aucune information n'est disponible pour cette page."))}</div></div>'''
         body = f'''<div style="margin-top:auto;margin-bottom:auto">{bar}
 <h1 style="font-size:{s.get("size",130)}px">{rich(s["title"])}</h1>
 <p style="margin-top:50px;font-size:44px">{rich(s.get("subtitle",""))}</p></div>'''

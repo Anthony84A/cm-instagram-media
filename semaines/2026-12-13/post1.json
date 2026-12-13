@@ -1,0 +1,7 @@
+[
+ {"type":"hook","mock":"phone","size":116,"title":"Votre site, [[sur téléphone]] ?","subtitle":"Ouvrez-le. **Maintenant.**"},
+ {"type":"tip","num":"01","title":"Vos clients sont sur mobile","text":"Beaucoup découvrent votre site **sur leur téléphone**, entre deux rendez-vous."},
+ {"type":"tip","num":"02","title":"Le test en 10 secondes","text":"Texte lisible **sans zoomer** ? Boutons faciles à toucher ? **Rien ne dépasse** sur le côté ?"},
+ {"type":"tip","num":"03","title":"Google regarde le mobile d'abord","text":"C'est la **version mobile** de votre site qui compte pour votre classement."},
+ {"type":"cta","title":"Gardez ce [[test]] sous la main","text":"Et refaites-le après **chaque modification** de votre site.","button":"Enregistrer ce Reel","note":"Développeur web · Vaucluse & Luberon"}
+]
