@@ -1,0 +1,36 @@
+[
+ {
+  "type": "hook",
+  "mock": "footer",
+  "year": "2023",
+  "news": "Fermeture estivale du 1er au 15 août 2022",
+  "size": 124,
+  "title": "Votre site affiche [[© 2023]] ?",
+  "subtitle": "Vos visiteurs, eux, **le voient.**"
+ },
+ {
+  "type": "tip",
+  "num": "01",
+  "title": "Un site figé inquiète",
+  "text": "Une date ancienne, des actus de 2022… Le visiteur se demande **si vous êtes toujours en activité.**"
+ },
+ {
+  "type": "tip",
+  "num": "02",
+  "title": "Le contrôle de fin d'année",
+  "text": "Année du pied de page, **horaires**, tarifs, photos, services : **tout est à jour** ?"
+ },
+ {
+  "type": "tip",
+  "num": "03",
+  "title": "L'année peut changer toute seule",
+  "text": "Une ligne de code suffit pour que la date **se mette à jour chaque 1er janvier.**"
+ },
+ {
+  "type": "cta",
+  "title": "Faites le test [[avant le 1er janvier]]",
+  "text": "Cinq minutes suffisent pour que votre site ait l'air **bien vivant.**",
+  "button": "Enregistrer ce Reel",
+  "note": "Développeur web · Vaucluse & Luberon"
+ }
+]

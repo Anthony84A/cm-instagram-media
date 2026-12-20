@@ -109,6 +109,21 @@ def slide(s, i, n):
 <span style="font-size:26px;color:var(--dim)">{e(s.get("url","votre-site.fr"))}</span></div>
 <div style="margin-top:14px;font-size:50px;color:#8ab4f8;font-weight:500">{e(s.get("result","Accueil"))} <span style="font-family:'JetBrains Mono';font-size:24px;color:#ff6b6b;vertical-align:middle">⚠ titre vide</span></div>
 <div style="margin-top:12px;font-size:28px;line-height:1.4;color:var(--soft)">{e(s.get("desc","Aucune information n'est disponible pour cette page."))}</div></div>'''
+        if s.get("mock") == "footer":  # pied de page d'un site resté figé (« © 2023 »)
+            bar = f'''<div class="browser" style="margin-bottom:70px;box-shadow:0 40px 80px rgba(0,0,0,.5)"><div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">{e(s.get("url","votre-site.fr"))}</span></div>
+<div style="background:#f3f5f9;padding:34px 40px 0">
+<div style="font-family:Poppins;font-weight:700;font-size:26px;color:#33405c">Actualités</div>
+<div style="margin-top:12px;font-size:24px;color:#6f7b93">{e(s.get("news","Fermeture estivale du 1er au 15 août 2022"))}</div>
+<div style="margin-top:30px;background:#1c2740;margin-left:-40px;margin-right:-40px;padding:30px 40px;display:flex;justify-content:space-between;align-items:center">
+<span style="font-size:34px;color:#c9d3e6;white-space:nowrap">© <b style="color:#ff6b6b">{e(s.get("year","2023"))}</b> Votre entreprise</span>
+<span style="white-space:nowrap;background:#ff6b6b;color:#fff;font-family:'JetBrains Mono';font-size:24px;padding:8px 18px;border-radius:999px;transform:rotate(-4deg)">⚠ pas à jour</span></div></div></div>'''
+        if s.get("mock") == "404":  # lien cassé : page introuvable
+            bar = f'''<div class="browser" style="margin-bottom:70px;box-shadow:0 40px 80px rgba(0,0,0,.5)"><div class="bar" style="height:76px"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+<span style="margin-left:20px;background:var(--void);border-radius:999px;padding:10px 26px;font-family:'JetBrains Mono';font-size:26px;color:var(--dim)">{e(s.get("url","votre-site.fr/tarifs"))}</span></div>
+<div style="background:#f3f5f9;padding:44px 40px;text-align:center">
+<div style="font-family:Poppins;font-weight:700;font-size:150px;line-height:1;color:#ff6b6b">404</div>
+<div style="margin-top:14px;font-family:Poppins;font-weight:600;font-size:38px;color:#1c2740">Page introuvable</div>
+<div style="margin-top:10px;font-size:24px;color:#6f7b93">La page que vous cherchez n'existe pas ou a été déplacée.</div></div></div>'''
         body = f'''<div style="margin-top:auto;margin-bottom:auto">{bar}
 <h1 style="font-size:{s.get("size",130)}px">{rich(s["title"])}</h1>
 <p style="margin-top:50px;font-size:44px">{rich(s.get("subtitle",""))}</p></div>'''

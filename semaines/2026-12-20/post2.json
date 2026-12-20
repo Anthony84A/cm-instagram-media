@@ -1,0 +1,9 @@
+[
+ {"type":"cover","tag":"checklist","title":"Avant de signer un [[devis de site]]","subtitle":"**5 questions** à poser à votre prestataire. Même à moi."},
+ {"type":"tip","num":"01","title":"Le nom de domaine sera-t-il à mon nom ?","text":"C'est **votre adresse** sur Internet. S'il est au nom du prestataire, vous risquez de **la perdre** le jour où vous changez."},
+ {"type":"tip","num":"02","title":"Combien coûtera le site chaque année ?","text":"Nom de domaine, **hébergement**, maintenance : demandez le **coût annuel**, pas seulement le prix de départ."},
+ {"type":"tip","num":"03","title":"Pourrai-je modifier mes textes moi-même ?","text":"Horaires, photos, tarifs : demandez **ce que vous pourrez changer seul** et ce qui passera par le prestataire."},
+ {"type":"tip","num":"04","title":"Le site sera-t-il prêt pour Google et le mobile ?","text":"Affichage sur téléphone, **titres des pages**, rapidité : ces bases doivent être **prévues dans le devis.**"},
+ {"type":"tip","num":"05","title":"Que se passe-t-il après la mise en ligne ?","text":"Mises à jour, **sauvegardes**, petites corrections : qui s'en occupe, et **à quel prix** ?"},
+ {"type":"cta","title":"Enregistrez [[ces 5 questions]]","text":"Et posez-les **avant de signer**, à moi comme à n'importe quel prestataire.","button":"Enregistrer le post","note":"Développeur web · Vaucluse & Luberon"}
+]

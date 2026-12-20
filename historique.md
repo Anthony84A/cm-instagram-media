@@ -123,3 +123,17 @@ Metricool : posts 466507764 (mar.), 466508117 (mer.), 466508134 (ven.), tous en 
 À suivre : pas de post « réalisation » depuis le 19 nov. ; demander si le site d'Emilie est livré, ou prévoir un post sur la boutique MAB en janvier.
 À comparer au prochain débrief : rétention des Reels à maquette (téléphone, résultat Google) par rapport à « Non sécurisé » ; enregistrements du comparatif ; messages « GOOGLE » reçus ; effet de la semaine avant Noël sur la portée.
 Retour d'Anthony (13 déc.) : aucun message privé ni demande de contact reçu depuis le début des posts hebdomadaires (16 nov.). À reprendre dans chaque débrief : demandes de contact à 0 pour l'instant.
+
+Débrief (au 20 déc.) :
+
+| Post | Portée | Vues | Likes | Comm. | Enreg. | Partages | Interactions | Taux | Abonnés |
+|---|---|---|---|---|---|---|---|---|---|
+| Reel « Site sur téléphone » (mar. 18 h) | 95 | 115 | 5 | 0 | 2 | 0 | 7 | 7,4 % | n. d. |
+| Landing / vitrine / boutique (mer. 10 h) | 17 | 48 | 6 | 0 | 2 | 0 | 8 | 47,1 % | 0 |
+| Reel « Accueil » sur Google (ven. 10 h) | 122 | 142 | 4 | 0 | 1 | 0 | 5 | 4,1 % | n. d. |
+
+Rétention : « Accueil » (faux résultat Google) 2,9 s de visionnage moyen, 67,2 % de « skip » (record, contre 71,5 % pour « Non sécurisé ») ; « téléphone » 1,9 s, 88,7 % de « skip ».
+Compte (14 → 19 déc.) : abonnés 1 010 → 1 006 (+5, −7) ; portée cumulée 240 (contre 253) ; vues 348 (contre 429) ; comptes ayant interagi 16 (contre 15).
+30 jours (20 nov. → 19 déc.) : 935 comptes touchés (contre 775), 1 555 vues, 68 comptes ayant interagi, abonnés +24 / −41 (1 023 → 1 006). Portée moyenne sur 4 semaines : ≈ 113 par Reel, ≈ 16 par carrousel.
+Avis : le faux résultat Google donne le meilleur Reel du compte (portée et rétention) ; avec « Non sécurisé », les deux meilleures accroches reproduisent une interface que tout le monde connaît (navigateur, Google) avec une alerte rouge. La maquette de téléphone, plus chargée et moins lisible en 1 s, retombe à 89 % de « skip ». Le comparatif fait 2 enregistrements (contre 3) : ce format garde un public fidèle mais très restreint. Messages « GOOGLE » : à confirmer par Anthony (0 demande de contact connue depuis le lancement). Érosion des abonnés toujours ≈ −2 à −5 par semaine.
+Ajustements : 1) accroches de Reel uniquement en « interface familière + alerte rouge » (navigateur, page web), plus de maquette de téléphone ; 2) semaine de Noël : publier lundi, mardi et mercredi à 10 h, rien à partir du 24 (test du lundi 10 h, bien noté par Metricool) ; 3) carrousel « checklist à garder » lié aux projets 2027 (questions avant de signer un devis), avec « Enregistrez ».

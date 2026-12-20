@@ -1,0 +1,7 @@
+[
+ {"type":"hook","mock":"404","url":"votre-site.fr/tarifs","size":116,"title":"Votre lien mène [[nulle part]] ?","subtitle":"Le client, lui, **s'en va.**"},
+ {"type":"tip","num":"01","title":"C'est un lien cassé","text":"Une page renommée ou supprimée, et **vos anciens liens** affichent « page introuvable »."},
+ {"type":"tip","num":"02","title":"Où ça casse le plus","text":"Après une **refonte**, dans votre **bio Instagram**, sur votre **fiche Google** ou vos cartes de visite."},
+ {"type":"tip","num":"03","title":"La solution : la redirection","text":"Une **redirection 301** envoie l'ancienne adresse vers la bonne page. Vos clients **arrivent au bon endroit.**"},
+ {"type":"cta","title":"Un doute sur [[vos liens]] ?","text":"Je vous dis **lesquels sont cassés** et comment les réparer.","button":"Écrivez-moi « LIEN »","note":"En message privé · réponse sous 24 h"}
+]
