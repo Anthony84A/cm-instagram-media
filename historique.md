@@ -137,3 +137,19 @@ Compte (14 → 19 déc.) : abonnés 1 010 → 1 006 (+5, −7) ; portée cumulé
 30 jours (20 nov. → 19 déc.) : 935 comptes touchés (contre 775), 1 555 vues, 68 comptes ayant interagi, abonnés +24 / −41 (1 023 → 1 006). Portée moyenne sur 4 semaines : ≈ 113 par Reel, ≈ 16 par carrousel.
 Avis : le faux résultat Google donne le meilleur Reel du compte (portée et rétention) ; avec « Non sécurisé », les deux meilleures accroches reproduisent une interface que tout le monde connaît (navigateur, Google) avec une alerte rouge. La maquette de téléphone, plus chargée et moins lisible en 1 s, retombe à 89 % de « skip ». Le comparatif fait 2 enregistrements (contre 3) : ce format garde un public fidèle mais très restreint. Messages « GOOGLE » : à confirmer par Anthony (0 demande de contact connue depuis le lancement). Érosion des abonnés toujours ≈ −2 à −5 par semaine.
 Ajustements : 1) accroches de Reel uniquement en « interface familière + alerte rouge » (navigateur, page web), plus de maquette de téléphone ; 2) semaine de Noël : publier lundi, mardi et mercredi à 10 h, rien à partir du 24 (test du lundi 10 h, bien noté par Metricool) ; 3) carrousel « checklist à garder » lié aux projets 2027 (questions avant de signer un devis), avec « Enregistrez ».
+
+## Semaine du 21 décembre 2026 (Noël)
+
+| Date | Pilier | Format | Sujet |
+|---|---|---|---|
+| Lun. 21 déc., 10 h | Expertise (maintenance) | Reel 12 s (texte animé, muet) | Votre site affiche « © 2023 » ? Le contrôle de fin d'année |
+| Mar. 22 déc., 10 h | Pédagogie | Carrousel 7 slides | Avant de signer un devis de site : 5 questions à poser |
+| Mer. 23 déc., 10 h | Expertise (SEO) | Reel 12 s (texte animé, muet) | Erreur 404 : votre lien mène nulle part ? (redirection 301) |
+
+Enseignements appliqués (stats du 20 nov. au 19 déc.) : les accroches qui reproduisent une interface connue avec une alerte rouge (« Non sécurisé », faux résultat Google) sont les seules sous 72 % de « skip » ; la maquette de téléphone a fait 89 %. Donc 2 nouvelles maquettes de navigateur. Publication groupée lun., mar. et mer. à 10 h avant le 24 (premier test du lundi). Carrousel en checklist à enregistrer.
+Tests de la semaine : lundi 10 h ; « Enregistrez » (posts 1 et 2) ; « Écrivez-moi LIEN » en message privé (post 3).
+Outillage : le type « hook » de `render.py` accepte `mock: "footer"` (pied de page daté, champs `year`, `news`, `url`) et `mock: "404"` (page introuvable, champ `url`). Reels montés comme avant (5 écrans de 2,6 s, slideleft 0,3 s, zoom sur la 1re image, piste muette, 11,8 s), miniature via `videoThumbnailUrl`.
+Retours d'Anthony (20 déc.) : a tout validé sans modification. Toujours aucun message privé ni demande de contact depuis le lancement (« GOOGLE » : 0). Il est ouvert à un changement de visuel (« à toi de voir »).
+Décision visuel : on garde l'identité (cohérente avec le site, et la rétention des Reels s'améliore). Le problème des 0 contacts tient surtout à la portée (≈ 1 000 comptes par mois, peu d'abonnés locaux et ciblés) et aux demandes d'action. Piste pour janvier : tester une couverture de carrousel plus contrastée (fond clair) pour la comparer au fond sombre, remettre une réalisation (boutique MAB) et une demande d'action vers le lien en bio et le formulaire de devis.
+Metricool : posts 477294530 (lun.), 477294561 (mar.), 477294586 (mer.), tous en autoPublish.
+À comparer au prochain débrief : rétention des maquettes « footer » et « 404 » par rapport à « Accueil » (67 %) ; effet du lundi 10 h ; effet de la semaine de Noël sur la portée ; messages « LIEN ».
